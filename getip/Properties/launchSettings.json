@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "getip": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
